@@ -1,0 +1,11 @@
+# Ignore files with no extension (compiled programs)...
+*
+!*/
+!*.*
+!Makefile
+
+# ...and other build output
+*.o
+*.out
+*.swp
+*~
